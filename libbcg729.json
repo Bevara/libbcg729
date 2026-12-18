@@ -1,0 +1,40 @@
+{
+    "name": "libbcg729",
+    "Format": [
+        "G729"
+    ],
+    "version": "1.0.0",
+    "description": "G.729 Annex A/B speech decoder",
+    "filters": [
+        "g729dec"
+    ],
+    "help": "This filter decodes ITU-T G.729 Annex A/B speech using bcg729, to 16-bit mono at 8 kHz. It reads raw 10-octet frames (.g729) and the ITU-T serial bitstream (.bit), which also carries Annex B silence frames and frame erasures.",
+    "support": [
+        "audio"
+    ],
+    "sources": "https://github.com/Bevara/libbcg729",
+    "filter_source": {
+        "g729dec": "dec_g729.c"
+    },
+    "extension": {
+        "g729": "audio",
+        "bit": "audio"
+    },
+    "using": [
+        "mm_solver_minimal_1.0.1",
+        "mm_solver_1.0.1",
+        "mm_solver_1.0.2",
+        "mm_solver_1.0.3",
+        "mm_solver_1.0.4",
+        "mm_solver_1.0.5",
+        "mm_solver_1.0.6",
+        "mm_solver_1.0.7",
+        "mm_solver_1.0.8",
+        "mm_solver_1.0.9"
+    ],
+    "patents": {
+        "status": "expired",
+        "note": "ITU-T G.729 (1996), Annex A and B (1996); the pool's licensing programme ended in 2017",
+        "checked": "2026-12-09"
+    }
+}
